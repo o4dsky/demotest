@@ -1,0 +1,18 @@
+{
+  "templateId": "33bf65e7-aa0c-4e54-86fd-6a86d7ce49b3",
+  "name": "sendEmail",
+  "category": "sendEmail",
+  "fieldGroups": [
+    {
+      "groupId": "677934f2-2856-4084-89f6-708eee3b0ae0",
+      "name": "action",
+      "fields": [
+        {
+          "fieldId": "c9caf16e-427b-4e3a-b482-97463665d619",
+          "label": "handler",
+          "type": "function"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "templateId": "dda31933-9e8e-436e-b84a-ddb9c0215eb9",
+  "name": "testing_SQL",
+  "category": "testing_SQL_category",
+  "fieldGroups": [
+    {
+      "groupId": "b34bf76e-b00c-4df1-a147-ed504a171b15",
+      "name": "action",
+      "fields": [
+        {
+          "fieldId": "7ae3c6d0-bbbf-4f8f-9d46-b300f9322c51",
+          "label": "query",
+          "type": "sql"
+        }
+      ]
+    }
+  ]
+}

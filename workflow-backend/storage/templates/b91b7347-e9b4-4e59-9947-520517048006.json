@@ -1,0 +1,38 @@
+{
+  "templateId": "b91b7347-e9b4-4e59-9947-520517048006",
+  "name": "database_connecter_template",
+  "category": "database_connecter_template_category",
+  "fieldGroups": [
+    {
+      "groupId": "e5affe06-2d1b-48f7-ac67-169998c728a2",
+      "name": "action",
+      "fields": [
+        {
+          "fieldId": "6a4ef3e1-8d9a-4eb8-92f0-b320b966d853",
+          "label": "host",
+          "type": "text"
+        },
+        {
+          "fieldId": "bc084939-de16-4e48-b911-348e368b5216",
+          "label": "port",
+          "type": "text"
+        },
+        {
+          "fieldId": "a9f9cd97-b29c-4e09-afd7-d20f1220a428",
+          "label": "username",
+          "type": "multiselect"
+        },
+        {
+          "fieldId": "af36bf09-50e5-4fb3-98f7-8c1a35d6f25a",
+          "label": "password",
+          "type": "radio"
+        },
+        {
+          "fieldId": "309b7355-29cf-4238-bb67-5bbef1a80912",
+          "label": "db_name",
+          "type": "checkbox"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "templateId": "97b066c3-c5b7-4921-bee9-20bb472a5c9d",
+  "name": "testing-sql-query",
+  "category": "SQL QUERY ",
+  "fieldGroups": [
+    {
+      "groupId": "f984d2e4-4a79-494d-8c91-77924737ab02",
+      "name": "action",
+      "fields": [
+        {
+          "fieldId": "c6bc780e-d5be-4eab-8585-c8a85ce0a853",
+          "label": "handler",
+          "type": "text"
+        },
+        {
+          "fieldId": "dc0e090c-d616-4483-be85-0ff057f04d8a",
+          "label": "query",
+          "type": "sql"
+        }
+      ]
+    }
+  ]
+}

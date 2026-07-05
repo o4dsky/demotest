@@ -1,0 +1,38 @@
+{
+  "337b191c-db0e-4fbe-93c1-93258b538835": {
+    "connectorId": "bd61ae2c-a15c-48d4-90d8-93b5609aa08b",
+    "templateId": "38dd1018-ccca-4350-8f6d-1fa45d02eaa5",
+    "values": {
+      "87d1437d-ec84-43ae-8a1e-b580a27ea284": "api.loginUser",
+      "dbfe4a96-5b5b-44c3-8693-5d387c444047": "user"
+    }
+  },
+  "2772c9e9-c661-4ec1-b769-41e850e8039c": {
+    "connectorId": "6148fbd6-077d-4bbe-8444-060f07d7b749",
+    "templateId": "33bf65e7-aa0c-4e54-86fd-6a86d7ce49b3",
+    "values": {
+      "c9caf16e-427b-4e3a-b482-97463665d619": "notification.sendEmail"
+    }
+  },
+  "7c2f7525-5605-4b90-b0f4-457fcadef627": {
+    "connectorId": "6148fbd6-077d-4bbe-8444-060f07d7b749",
+    "templateId": "33bf65e7-aa0c-4e54-86fd-6a86d7ce49b3",
+    "values": {
+      "c9caf16e-427b-4e3a-b482-97463665d619": "notification.sendEmail"
+    }
+  },
+  "43baeb7a-abe6-48ec-b3cd-a963ab95ce8a": {
+    "connectorId": "6148fbd6-077d-4bbe-8444-060f07d7b749",
+    "templateId": "33bf65e7-aa0c-4e54-86fd-6a86d7ce49b3",
+    "values": {
+      "c9caf16e-427b-4e3a-b482-97463665d619": "notification.sendEmail"
+    }
+  },
+  "46f9efa1-e387-4f9e-8714-21fec6bab1cc": {
+    "connectorId": "6148fbd6-077d-4bbe-8444-060f07d7b749",
+    "templateId": "33bf65e7-aa0c-4e54-86fd-6a86d7ce49b3",
+    "values": {
+      "c9caf16e-427b-4e3a-b482-97463665d619": "notification.sendEmail"
+    }
+  }
+}

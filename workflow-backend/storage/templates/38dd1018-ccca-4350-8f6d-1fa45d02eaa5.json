@@ -1,0 +1,23 @@
+{
+  "templateId": "38dd1018-ccca-4350-8f6d-1fa45d02eaa5",
+  "name": "login-api",
+  "category": "login-api",
+  "fieldGroups": [
+    {
+      "groupId": "e477206f-017f-4b0f-b4d1-6560681e0de0",
+      "name": "action",
+      "fields": [
+        {
+          "fieldId": "87d1437d-ec84-43ae-8a1e-b580a27ea284",
+          "label": "handler",
+          "type": "function"
+        },
+        {
+          "fieldId": "dbfe4a96-5b5b-44c3-8693-5d387c444047",
+          "label": "saveAs",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
